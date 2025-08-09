@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+input {
+  width: 60%;
+  padding: 0.5rem;
+  margin-right: 1rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+}
+
+#results {
+  margin-top: 2rem;
+}
+
+.product {
+  border-bottom: 1px solid #ccc;
+  padding: 1rem 0;
+}
+
+.product img {
+  height: 100px;
+}
